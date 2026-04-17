@@ -1,0 +1,10 @@
+.env
+.env.local
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+live/state.json

@@ -1,0 +1,18 @@
+---
+pid: 18340
+cwd: "C:\\Users\\lucas\\.cursor\\projects\\empty-window"
+command: "taskkill /PID 22804 /F; python -m streamlit cache clear; python -m streamlit run app.py --server.headless true --server.port 8501"
+started_at: 2026-04-16T15:05:47.797Z
+running_for_ms: 5019     
+---
+ERFOLGREICH: Der Prozess mit PID 22804 wurde beendet.
+
+Collecting usage statistics. To deactivate, set browser.gatherUsageStats to false.
+
+2026-04-16 17:05:51.554 Port 8501 is not available
+
+---
+exit_code: 1
+elapsed_ms: 5526
+ended_at: 2026-04-16T15:05:53.323Z
+---

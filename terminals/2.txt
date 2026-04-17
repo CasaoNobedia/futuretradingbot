@@ -1,0 +1,6 @@
+---
+pid: 15312
+cwd: |
+  C:\Users\lucas
+---
+PS C:\Users\lucas>

@@ -1,0 +1,42 @@
+---
+pid: 23516
+cwd: "C:\\Users\\lucas\\.cursor\\projects\\empty-window"
+command: "python -m backtest.run_test1"
+started_at: 2026-04-16T11:24:19.551Z
+running_for_ms: 165092   
+---
+RAVEUSDT: candles=129600 trades=19690
+SOLUSDT: candles=129600 trades=7929
+ENJUSDT: candles=129600 trades=13252
+XRPUSDT: candles=129600 trades=6879
+BIOUSDT: candles=129600 trades=13885
+DOGEUSDT: candles=129600 trades=7451
+1000PEPEUSDT: candles=129600 trades=11118
+ORDIUSDT: candles=129600 trades=10690
+ZECUSDT: candles=129600 trades=14582
+HYPEUSDT: candles=129600 trades=13550
+
+Topline summary:
+      symbol  trades  win_rate  liquidation_rate  avg_net_pnl_usdt  median_net_pnl_usdt  total_net_pnl_usdt  net_return_on_margin  max_drawdown_usdt  profit_factor  expectancy_usdt
+1000PEPEUSDT   11118  0.806710          0.193200         -0.579402             0.074775        -6441.794014             -0.115880       -6442.260675       0.094293        -0.579402
+     BIOUSDT   13885  0.793230          0.206770         -0.625308             0.074775        -8682.398869             -0.125062       -8683.370944       0.086637        -0.625308
+    DOGEUSDT    7451  0.810898          0.188968         -0.565130             0.074775        -4210.783500             -0.113026       -4207.622019       0.096897        -0.565130
+     ENJUSDT   13252  0.774449          0.225475         -0.688755             0.074775        -9127.383904             -0.137751       -9127.608229       0.077557        -0.688755
+    HYPEUSDT   13550  0.812325          0.187601         -0.560575             0.074775        -7595.790583             -0.112115       -7596.164458       0.097763        -0.560575
+    ORDIUSDT   10690  0.798971          0.201029         -0.605870             0.074775        -6476.752881             -0.121174       -6477.351081       0.089756        -0.605870
+    RAVEUSDT   19690  0.755155          0.244845         -0.754223             0.074775       -14850.652181             -0.150845      -14851.325156       0.069653        -0.754223
+     SOLUSDT    7929  0.814100          0.185774         -0.554406             0.074775        -4395.881824             -0.110881       -4396.180924       0.098938        -0.554406
+     XRPUSDT    6879  0.812182          0.187673         -0.560886             0.074775        -3858.338080             -0.112177       -3858.412855       0.097698        -0.560886
+     ZECUSDT   14582  0.807845          0.192086         -0.575721             0.074775        -8395.160535             -0.115144       -8395.459635       0.094960        -0.575721
+         ALL  119026  0.794171          0.205770         -0.622006             0.074775       -74034.936372             -0.124401      -74035.609347       0.087151        -0.622006
+
+Summary saved to: results\test1_summary.csv
+Trades saved to: results\test1_trades.csv
+Parquet target: results\test1_trades.parquet
+Run metadata: results\test1_run_metadata.json
+
+---
+exit_code: 0
+elapsed_ms: 167231
+ended_at: 2026-04-16T11:27:06.782Z
+---

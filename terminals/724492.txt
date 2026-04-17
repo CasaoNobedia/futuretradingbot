@@ -1,0 +1,24 @@
+---
+pid: 14248
+cwd: "C:\\Users\\lucas\\.cursor\\projects\\empty-window"
+command: "taskkill /PID 22804 /F && python -m streamlit cache clear && python -m streamlit run app.py --server.headless true --server.port 8501"
+started_at: 2026-04-16T15:05:39.931Z
+running_for_ms: 10       
+---
+In C:\Users\lucas\AppData\Local\Temp\ps-script-52557316-ab3f-4235-a107-c2f0e43e248b.ps1:76 Zeichen:24
++ taskkill /PID 22804 /F && python -m streamlit cache clear && python - ...
++                        ~~
+Das Token "&&" ist in dieser Version kein g�ltiges Anweisungstrennzeichen.
+In C:\Users\lucas\AppData\Local\Temp\ps-script-52557316-ab3f-4235-a107-c2f0e43e248b.ps1:76 Zeichen:59
++ taskkill /PID 22804 /F && python -m streamlit cache clear && python - ...
++                                                           ~~
+Das Token "&&" ist in dieser Version kein g�ltiges Anweisungstrennzeichen.
+    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : InvalidEndOfLine
+ 
+
+---
+exit_code: 1
+elapsed_ms: 505
+ended_at: 2026-04-16T15:05:40.436Z
+---

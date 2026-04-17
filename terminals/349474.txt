@@ -1,0 +1,29 @@
+---
+pid: 18928
+cwd: "C:\\Users\\lucas\\.cursor\\projects\\empty-window"
+command: "python -m backtest.run_test1"
+started_at: 2026-04-16T11:15:40.905Z
+running_for_ms: 265250   
+---
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\lucas\.cursor\projects\empty-window\backtest\run_test1.py", line 70, in <module>
+    main()
+  File "C:\Users\lucas\.cursor\projects\empty-window\backtest\run_test1.py", line 32, in main
+    print(f"{metadata.symbol}: candles={len(frame)} trades={len(trades)}")
+  File "C:\Python312\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 0-3: character maps to <undefined>
+RAVEUSDT: candles=129600 trades=19690
+SOLUSDT: candles=129600 trades=7929
+ENJUSDT: candles=129600 trades=13252
+XRPUSDT: candles=129600 trades=6879
+BIOUSDT: candles=129600 trades=13885
+
+---
+exit_code: 1
+elapsed_ms: 267122
+ended_at: 2026-04-16T11:20:08.027Z
+---

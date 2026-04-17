@@ -1,0 +1,42 @@
+---
+pid: 9316
+cwd: "C:\\Users\\lucas\\.cursor\\projects\\empty-window"
+command: "python -m backtest.run_test1"
+started_at: 2026-04-16T11:20:25.212Z
+running_for_ms: 200456   
+---
+RAVEUSDT: candles=129600 trades=19690
+SOLUSDT: candles=129600 trades=7929
+ENJUSDT: candles=129600 trades=13252
+XRPUSDT: candles=129600 trades=6879
+BIOUSDT: candles=129600 trades=13885
+币安人生USDT: candles=129600 trades=23444
+DOGEUSDT: candles=129600 trades=7476
+1000PEPEUSDT: candles=129600 trades=10961
+ORDIUSDT: candles=129600 trades=10678
+XAUTUSDT: candles=30084 trades=360
+
+Topline summary:
+      symbol  trades  win_rate  liquidation_rate  avg_net_pnl_usdt  median_net_pnl_usdt  total_net_pnl_usdt  net_return_on_margin  max_drawdown_usdt  profit_factor  expectancy_usdt
+1000PEPEUSDT   10961  0.806131          0.193778         -0.581373             0.074775        -6372.433431             -0.116275       -6372.732531       0.093943        -0.581373
+     BIOUSDT   13885  0.793230          0.206770         -0.625308             0.074775        -8682.398869             -0.125062       -8683.370944       0.086637        -0.625308
+    DOGEUSDT    7476  0.807517          0.192349         -0.576592             0.074775        -4310.605395             -0.115318       -4310.754945       0.094795        -0.576592
+     ENJUSDT   13252  0.774449          0.225475         -0.688755             0.074775        -9127.383904             -0.137751       -9127.608229       0.077557        -0.688755
+    ORDIUSDT   10678  0.799213          0.200787         -0.605050             0.074775        -6460.721150             -0.121010       -6461.020250       0.089892        -0.605050
+    RAVEUSDT   19690  0.755155          0.244845         -0.754223             0.074775       -14850.652181             -0.150845      -14851.325156       0.069653        -0.754223
+     SOLUSDT    7929  0.814100          0.185774         -0.554406             0.074775        -4395.881824             -0.110881       -4396.180924       0.098938        -0.554406
+    XAUTUSDT     360  0.850000          0.147222         -0.427742             0.074775         -153.987201             -0.085548        -154.211526       0.129368        -0.427742
+     XRPUSDT    6879  0.812182          0.187673         -0.560886             0.074775        -3858.338080             -0.112177       -3858.412855       0.097698        -0.560886
+    币安人生USDT   23444  0.773716          0.226241         -0.691319             0.074775       -16207.279611             -0.138264      -16207.503936       0.077225        -0.691319
+         ALL  114554  0.786005          0.213934         -0.649647             0.074775       -74419.681648             -0.129929      -74420.354623       0.082964        -0.649647
+
+Summary saved to: results\test1_summary.csv
+Trades saved to: results\test1_trades.csv
+Parquet target: results\test1_trades.parquet
+Run metadata: results\test1_run_metadata.json
+
+---
+exit_code: 0
+elapsed_ms: 203699
+ended_at: 2026-04-16T11:23:48.911Z
+---

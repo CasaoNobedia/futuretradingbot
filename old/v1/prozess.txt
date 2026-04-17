@@ -1,0 +1,6 @@
+1. X Dev Account erstellt.
+2. Versucht X API zu verwenden. man kann aber nur 1 anfrage alle 15min machen.
+3. puppeteer verwendet zum scrapen
+4. Teilweise Errors weil nicht immer text
+5. Projekt Modular aufbauen, damit skalierbar
+6.
